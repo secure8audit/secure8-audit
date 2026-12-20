@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://secure8audit.com.au/sitemap.xml

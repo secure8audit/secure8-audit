@@ -1,0 +1,2093 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, minimum-scale=1.0, initial-scale=1.0" name="viewport"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<title>What is ISM-1485 and how to implement</title>
+<meta content="ISM-1485 for the Essential Eight Maturity Model, compliance, auditing, risk assessment, and automated security auditing." name="description"/>
+<link href="https://secure8audit.com.au/ism-1485/" rel="canonical"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="article" property="og:type"/>
+<meta content="What is ISM-1485 and how to implement" property="og:title"/>
+<meta content="ISM-1485 for the Essential Eight Maturity Model, compliance, auditing, risk assessment, and automated security auditing." property="og:description"/>
+<meta content="https://secure8audit.com.au/ism-1485/" property="og:url"/>
+<meta content="SecurE8 Essential Eight Auditor" property="og:site_name"/>
+<meta content="2025-09-29T00:51:37+00:00" property="article:modified_time"/>
+<meta content="https://secure8audit.com.au/wp-content/uploads/2024/10/Product1.png" property="og:image"/>
+<meta content="429" property="og:image:width"/>
+<meta content="287" property="og:image:height"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link href="../wp-content/plugins/iThemeland-Grid-For-VC/assets/css/front/it_pl_grid.min.css" id="it_pl_grid_style-css" media="" rel="stylesheet"/>
+<link href="../wp-content/plugins/mgroadmaptimeline/assets/frontend.css" id="mgurt-style-frontend-css" media="all" rel="stylesheet"/>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="site-designer-shared-pattern-classes-inline-css">
+/* Dark cover/section overlay + on-dark text. */
+body .wp-site-blocks .is-style-overlay-dark .wp-block-cover__background { background-color: var(--wp--preset--color--base-3); color: var(--wp--preset--color--contrast-3); }
+.wp-block-cover.is-style-overlay-dark .wp-block-cover__background.has-background-dim { opacity: 0.50 !important; }
+:is(.wp-block-designsetgo-section, .wp-block-designsetgo-scroll-slides).is-style-overlay-dark { --dsgo-overlay-color: var(--wp--preset--color--base-3); --dsgo-overlay-opacity: 0.50; color: var(--wp--preset--color--contrast-3); }
+.dsgo-image-accordion-item.is-style-overlay-dark { --dsgo-overlay-color: var(--wp--preset--color--base-3); }
+.wp-block-group.has-background.is-style-overlay-dark { box-shadow: inset 0 0 0 9999px color-mix(in srgb, var(--wp--preset--color--base-3) 50%, transparent); }
+body .wp-site-blocks .is-style-overlay-dark, body .wp-site-blocks .is-style-on-dark { --dsgo-text-color: var(--wp--preset--color--contrast-3); color: var(--wp--preset--color--contrast-3) !important; }
+body .wp-site-blocks .is-style-overlay-dark :is(h1,h2,h3,h4,h5,h6,p,li,blockquote,cite), body .wp-site-blocks .is-style-on-dark :is(h1,h2,h3,h4,h5,h6,p,li,blockquote,cite) { color: var(--wp--preset--color--contrast-3) !important; }
+
+/* Solid dark section background + light text. */
+.is-style-bg-dark { background-color: var(--wp--preset--color--contrast); color: var(--wp--preset--color--base); }
+.is-style-bg-dark a { color: var(--wp--preset--color--base); }
+/*# sourceURL=site-designer-shared-pattern-classes-inline-css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link href="../wp-content/plugins/applay-showcase/js/owl-carousel/owl.carousel.css" id="owl-carousel-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/plugins/applay-showcase/js/owl-carousel/owl.theme.css" id="owl-carousel-theme-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/plugins/applay-showcase/style.css" id="ias-css-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/plugins/applay-showcase/devices/assets/style.css" id="ias-devide-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/plugins/applay-showcase/devices/new/devices.min.css" id="ias-devide-new-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/plugins/applay-showcase/font-awesome/css/font-awesome.min.css" id="font-awesome-css" media="all" rel="stylesheet"/>
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link href="../wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css" id="wp-pagenavi-css" media="all" rel="stylesheet"/>
+<link href="../wp-includes/css/dist/theme/design-tokens.min.css" id="wp-theme-css" media="all" rel="stylesheet"/>
+<link href="../wp-includes/css/dist/components/style.min.css" id="wp-components-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/mu-plugins/vendor/wpex/godaddy-launch/includes/Dependencies/GoDaddy/Styles/build/latest.css" id="godaddy-styles-css" media="all" rel="stylesheet"/>
+<link href="//fonts.googleapis.com/css?family=Raleway|Oswald:400&amp;ver=7.1.4" id="applay-google-font-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/themes/applay/css/bootstrap.min.css" id="bootstrap-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/themes/applay/js/colorbox/colorbox.css" id="colorbox-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/themes/applay/style.css" id="applay-style-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/themes/applay/css/modern-style.css" id="applay-modern-style-css" media="all" rel="stylesheet"/>
+<style id="applay-modern-style-inline-css">
+    .page-heading{
+
+        background-image:url(../wp-content/uploads/2024/10/003-v2.jpg);
+
+        background-color:;
+
+        background-position:;
+
+        background-repeat:;
+
+        background-size:cover;
+
+        background-attachment:fixed;
+
+    }
+
+    .navbar-header .logo.sticky{ display:none}
+
+    #main-nav.affix .navbar-header .logo{ display:none}
+
+    #main-nav.affix .navbar-header .logo.sticky{ display:inline-block}
+
+    #main-nav.affix .style-off-canvas .navbar-header .logo.sticky{ display:block}                   
+
+    body, #main-nav .navbar-nav>li>a .menu-description{
+
+        font-family: "Raleway",sans-serif;
+
+    }
+
+	body {
+
+        font-size: 14px;
+
+    }
+
+    .main-color-1, .main-color-1-hover:hover, a:hover, a:focus, .dark-div a:hover,
+
+    header .multi-column > .dropdown-menu>li>a:hover,
+
+    header .multi-column > .dropdown-menu .menu-column>li>a:hover,
+
+    .item-meta a:not(.btn):hover,
+
+    .single-post-navigation-item a:hover h4, .single-post-navigation-item a:hover i,
+
+    .map-link.small-text,
+
+    .single-course-detail .cat-link:hover,
+
+    .related-product .ev-title a:hover,
+
+    .woocommerce-review-link,
+
+    .woocommerce #content div.product p.price,
+
+    .woocommerce-tabs .active,
+
+    .woocommerce p.stars a, .woocommerce-page p.stars a,
+
+    .woocommerce .star-rating:before, .woocommerce-page .star-rating:before, .woocommerce .star-rating span:before, .woocommerce-page .star-rating span:before, .woocommerce ul.products li.product .price, .woocommerce-page ul.products li.product .price,
+
+    .vc_tta-tabs:not([class*="vc_tta-gap"]):not(.vc_tta-o-no-fill).vc_tta-tabs-position-left .vc_tta-tab.vc_active > a,
+
+    .vc_tta-tabs:not([class*="vc_tta-gap"]):not(.vc_tta-o-no-fill).vc_tta-tabs-position-left .vc_tta-tab:hover > a,
+
+    .wpb_wrapper .wpb_content_element .wpb_tabs_nav li.ui-tabs-active, .wpb_wrapper .wpb_content_element .wpb_tabs_nav li:hover,
+
+    .grid-overlay .star-rating span,
+
+    .ia-icon, .light .ia-icon,
+
+    .wpb_wrapper .wpb_accordion .wpb_accordion_wrapper .ui-accordion-header-active, .wpb_wrapper .wpb_accordion .wpb_accordion_wrapper .wpb_accordion_header:hover,
+
+    #content .wpb_wrapper h4.wpb_toggle:hover,
+
+    #content .wpb_wrapper h4.wpb_toggle.wpb_toggle_title_active,
+
+    .underline-style ul li ul li:before, .normal-sidebar .underline-style ul li ul li:before,
+
+    .bbp-topic-meta .bbp-topic-started-by a,
+
+    li.bbp-topic-title .bbp-topic-permalink:hover, #bbpress-forums li.bbp-body ul.topic .bbp-topic-title:hover a, #bbpress-forums li.bbp-body ul.forum .bbp-forum-info:hover .bbp-forum-title,
+
+    #bbpress-forums .bbp-body li.bbp-topic-freshness .bbp-author-name,
+
+    #bbpress-forums .bbp-body li.bbp-forum-freshness .bbp-author-name,
+
+    #bbpress-forums .type-forum p.bbp-topic-meta span a,
+
+    #bbpress-forums #bbp-user-wrapper h2.entry-title,
+
+    #bbpress-forums div.bbp-reply-author .bbp-author-role,
+
+    .bbp-reply-header .bbp-meta a:hover,
+
+    div.bbp-template-notice a.bbp-author-name,
+
+    #bbpress-forums li.bbp-body ul.topic .bbp-topic-title:hover:before, #bbpress-forums li.bbp-body ul.forum .bbp-forum-info:hover:before,
+
+    .vc_tta-tabs:not([class*="vc_tta-gap"]):not(.vc_tta-o-no-fill).vc_tta-tabs-position-top .vc_tta-tab.vc_active > a,
+
+    .vc_tta-tabs:not([class*="vc_tta-gap"]):not(.vc_tta-o-no-fill).vc_tta-tabs-position-top .vc_tta-tab.hover > a,
+
+    .wpb_wrapper .wpb_content_element .wpb_tabs_nav li.ui-tabs-active a, .wpb_wrapper .wpb_content_element .wpb_tabs_nav li:hover a{
+
+        color:#1a7ec9;
+
+    }
+
+    .ia-icon, .light .ia-icon, .dark-div .ia-icon:hover, .ia-icon-box:hover .ia-icon,
+
+    .main-color-1-border,
+
+    input:not([type]):focus, input[type="color"]:focus, input[type="email"]:focus, input[type="number"]:focus, input[type="password"]:focus, input[type="tel"]:focus, input[type="url"]:focus, input[type="text"]:focus, .form-control:not(select):focus, textarea:focus{
+
+        border-color:#1a7ec9;
+
+    }
+
+    .related-item .price{color:#1a7ec9 !important;}
+
+    .features-control-item:after,
+
+    .main-color-2-bg,
+
+    .main-color-1-bg, .main-color-1-bg-hover:hover,
+
+    input[type=submit],
+
+    table:not(.shop_table)>thead, table:not(.shop_table)>tbody>tr:hover>td, table:not(.shop_table)>tbody>tr:hover>th,
+
+    header .dropdown-menu>li>a:hover, header .dropdown-menu>li>a:focus,
+
+    .widget-title:before,
+
+    .ia-heading h2:before, .member .member-info p:before, .related-product h3:before,
+
+    .woocommerce-cart .shop_table.cart thead tr,
+
+    .owl-theme .owl-controls .owl-page.active span, .owl-theme .owl-controls.clickable .owl-page:hover span,
+
+    .navbar-inverse .navbar-nav>li>a:after, .navbar-inverse .navbar-nav>li>a:focus:after,
+
+    div.bbp-submit-wrapper .button,
+
+    #bbpress-forums #bbp-single-user-details #bbp-user-navigation li.current,
+
+    header .dropdown-menu>li>a:hover:before, header .dropdown-menu>li>a:focus:before,
+
+    .wp-block-button__link{
+
+        background-color:#1a7ec9;
+
+    }
+
+    
+
+    .btn-primary,
+
+    .ia-icon:hover,.ia-icon-box:hover .ia-icon,
+
+    .features-control-item.active .ia-icon,
+
+    .woocommerce a.button, .woocommerce button.button, .woocommerce input.button, .woocommerce #respond input#submit, .woocommerce #content input.button, .woocommerce-page a.button,
+
+    .woocommerce-page button.button, .woocommerce-page input.button, .woocommerce-page #respond input#submit, .woocommerce-page #content input.button,
+
+    .woocommerce #review_form #respond .form-submit input, .woocommerce-page #review_form #respond .form-submit input,
+
+    .woocommerce ul.products li.product.product-category h3:hover {
+
+    	background-color: #1a7ec9;
+
+    	border-color: #1a7ec9;
+
+    }
+
+    .woocommerce span.onsale, .woocommerce-page span.onsale,
+
+    .woocommerce a.button, .woocommerce button.button, .woocommerce input.button, .woocommerce #respond input#submit, .woocommerce #content input.button, .woocommerce-page a.button,
+
+    .woocommerce .widget_price_filter .ui-slider .ui-slider-handle, .woocommerce-page .widget_price_filter .ui-slider .ui-slider-handle,
+
+.woocommerce .widget_price_filter .ui-slider-horizontal .ui-slider-range, .woocommerce-page .widget_price_filter .ui-slider-horizontal .ui-slider-range,
+
+    .woocommerce-page button.button, .woocommerce-page input.button, .woocommerce-page #respond input#submit, .woocommerce-page #content input.button,
+
+	.wpb_accordion .wpb_accordion_wrapper .ui-state-active .ui-icon:before, .wpb_accordion .wpb_accordion_wrapper .ui-state-active .ui-icon:after, .wpb_wrapper .wpb_accordion .wpb_accordion_wrapper .wpb_accordion_header:hover .ui-icon:before, .wpb_wrapper .wpb_accordion .wpb_accordion_wrapper .wpb_accordion_header:hover .ui-icon:after,
+
+    .wpb_wrapper .wpb_toggle:hover:before, .wpb_wrapper .wpb_toggle:hover:after,
+
+    .wpb_wrapper h4.wpb_toggle.wpb_toggle_title_active:before, .wpb_wrapper h4.wpb_toggle.wpb_toggle_title_active:after,
+
+    #bbpress-forums li.bbp-header,
+
+    .woocommerce #review_form #respond .form-submit input, .woocommerce-page #review_form #respond .form-submit input{
+
+        background:#1a7ec9;
+
+    }
+
+    
+
+    .woocommerce-page button.button, .woocommerce-page input.button, .woocommerce-page #respond input#submit, .woocommerce-page #content input.button, .woocommerce a.button.alt,
+
+    .woocommerce a.button, .woocommerce button.button, .woocommerce input.button, .woocommerce #respond input#submit, .woocommerce #content input.button, .woocommerce-page a.button,
+
+    .woocommerce button.button.alt, .woocommerce input.button.alt, .woocommerce #respond input#submit.alt, .woocommerce #content input.button.alt, .woocommerce-page a.button.alt,
+
+    .woocommerce-page button.button.alt, .woocommerce-page input.button.alt, .woocommerce-page #respond input#submit.alt, .woocommerce-page #content input.button.alt, 
+
+    .woocommerce #review_form #respond .form-submit input, .woocommerce-page #review_form #respond .form-submit input{background:#1a7ec9;}
+
+    .thumbnail-overlay {
+
+    	background: rgba(26,126,201,0.8);
+
+    }
+
+    a.button.ia-addtocart{background-color: transparent; border-color:rgba(51,51,51,.05)}
+
+    a.button.ia-addtocart:hover{background-color: #1a7ec9; border-color: #1a7ec9;}
+
+    .wpb_wrapper .wpb_content_element .wpb_tabs_nav li.ui-tabs-active a, .wpb_wrapper .wpb_content_element .wpb_tabs_nav li:hover a,
+
+    .vc_tta-tabs:not([class*="vc_tta-gap"]):not(.vc_tta-o-no-fill).vc_tta-tabs-position-top .vc_tta-tab.vc_active > a,
+
+    .woocommerce #content div.product .woocommerce-tabs ul.tabs li.active a, .woocommerce div.product .woocommerce-tabs ul.tabs li.active a, .woocommerce-page #content div.product .woocommerce-tabs ul.tabs li.active a, .woocommerce-page div.product .woocommerce-tabs ul.tabs li.active a{box-shadow: inset 0 -3px 0 #1a7ec9;}
+
+    @media (min-width: 480px){
+
+    	.vc_tta-tabs:not([class*="vc_tta-gap"]):not(.vc_tta-o-no-fill).vc_tta-tabs-position-left .vc_tta-tab.vc_active > a,
+
+        .wpb_wrapper .wpb_tour.wpb_content_element .wpb_tabs_nav li:hover a,
+
+        .wpb_wrapper .wpb_tour.wpb_content_element .wpb_tabs_nav li.ui-tabs-active a{box-shadow: inset -3px 0 0 #1a7ec9;}
+
+    }
+
+
+
+    footer.main-color-2-bg, .main-color-2-bg.back-to-top{
+
+        background-color:#333333;
+
+    }
+
+.loader-2 i {
+
+	background:#1a7ec9}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-1 .grid-item {
+
+        width: 100%;
+
+    }
+
+    .ia-post-grid-1.has-featured-item .grid-item:first-child{
+
+    	width: 200%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-2 .grid-item {
+
+        width: 50%;
+
+    }
+
+    .ia-post-grid-2.has-featured-item .grid-item:first-child{
+
+    	width: 100%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-3 .grid-item {
+
+        width: 33.333333333333%;
+
+    }
+
+    .ia-post-grid-3.has-featured-item .grid-item:first-child{
+
+    	width: 66.666666666667%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-4 .grid-item {
+
+        width: 25%;
+
+    }
+
+    .ia-post-grid-4.has-featured-item .grid-item:first-child{
+
+    	width: 50%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-5 .grid-item {
+
+        width: 20%;
+
+    }
+
+    .ia-post-grid-5.has-featured-item .grid-item:first-child{
+
+    	width: 40%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-6 .grid-item {
+
+        width: 16.666666666667%;
+
+    }
+
+    .ia-post-grid-6.has-featured-item .grid-item:first-child{
+
+    	width: 33.333333333333%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-7 .grid-item {
+
+        width: 14.285714285714%;
+
+    }
+
+    .ia-post-grid-7.has-featured-item .grid-item:first-child{
+
+    	width: 28.571428571429%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-8 .grid-item {
+
+        width: 12.5%;
+
+    }
+
+    .ia-post-grid-8.has-featured-item .grid-item:first-child{
+
+    	width: 25%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-9 .grid-item {
+
+        width: 11.111111111111%;
+
+    }
+
+    .ia-post-grid-9.has-featured-item .grid-item:first-child{
+
+    	width: 22.222222222222%;
+
+    }
+
+}
+
+@media (min-width: 992px){
+
+    .ia-post-grid-10 .grid-item {
+
+        width: 10%;
+
+    }
+
+    .ia-post-grid-10.has-featured-item .grid-item:first-child{
+
+    	width: 20%;
+
+    }
+
+}
+
+body{
+
+  color:#000
+
+}
+/*# sourceURL=applay-modern-style-inline-css */
+</style>
+<link href="../wp-content/plugins/js_composer/assets/css/js_composer.min.css" id="js_composer_front-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/plugins/essential-grid/public/assets/font/fontello/css/fontello.css" id="tp-fontello-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/plugins/essential-grid/public/assets/css/settings.css" id="esg-plugin-settings-css" media="all" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Raleway:100,200,300,400,500,600,700,800,900&amp;ver=1.1.6" id="tp-raleway-css" media="all" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800&amp;ver=1.1.6" id="tp-open-sans-css" media="all" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&amp;ver=1.1.6" id="tp-lato-css" media="all" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Droid+Serif:400,700&amp;ver=1.1.6" id="tp-droid-serif-css" media="all" rel="stylesheet"/>
+<link href="../wp-content/plugins/mpc-massive/assets/css/mpc-styles.css" id="mpc-massive-style-css" media="all" rel="stylesheet"/>
+<script id="jquery-core-js" src="../wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="../wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<script type="text/javascript">
+
+jQuery(document).ready(function($){
+
+
+
+});
+
+</script>
+<link href="../wp-content/uploads/2024/10/cropped-favicon-32x32.png" rel="icon" sizes="32x32"/>
+<link href="../wp-content/uploads/2024/10/cropped-favicon-192x192.png" rel="icon" sizes="192x192"/>
+<link href="../wp-content/uploads/2024/10/cropped-favicon-180x180.png" rel="apple-touch-icon"/>
+<meta content="../wp-content/uploads/2024/10/cropped-favicon-270x270.png" name="msapplication-TileImage"/>
+<style id="wp-site-designer-contrast-fallback"> .wp-block-group:not([data-dsgo-inline-bg]),.wp-block-column:not([data-dsgo-inline-bg]),.wp-block-columns:not([data-dsgo-inline-bg]){--dsgo-text-color:initial;} :is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover:not(.has-text-color){color:var(--wp--preset--color--contrast-3) !important;--dsgo-text-color:var(--wp--preset--color--contrast-3);} body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h1:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h2:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h3:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h4:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h5:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h6:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) p:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) .wp-element-caption:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)){color:var(--dsgo-text-color,inherit) !important;} body .wp-site-blocks :is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column)[data-dsgo-inline-bg] .wp-block-button:is([class*="is-style-outline"],[class*="is-style-secondary"]) .wp-element-button{color:var(--dsgo-text-color,inherit) !important;border-color:currentColor !important;}body .wp-site-blocks :is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column)[data-dsgo-inline-bg] .wp-block-button:is([class*="is-style-outline"],[class*="is-style-secondary"]) .wp-element-button:hover{opacity:0.75;} body .wp-site-blocks [data-dsgo-inline-bg] h1:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h2:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h3:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h4:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h5:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h6:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] p:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] .wp-element-caption:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)){color:var(--dsgo-text-color,inherit) !important;} .wp-block-designsetgo-section.has-background:not([data-dsgo-inline-bg]):not(.has-text-color){color:var(--wp--preset--color--contrast);--dsgo-text-color:var(--wp--preset--color--contrast);} :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--accent-5);color:var(--wp--preset--color--contrast);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--contrast);} :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--accent-2);color:var(--wp--preset--color--contrast);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--contrast);} :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--accent-1);color:var(--wp--preset--color--contrast);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--contrast);} :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--accent-3);color:var(--wp--preset--color--accent-2);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--accent-2);} :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--base);}   body .wp-site-blocks input:not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([type="image"]):not([type="hidden"]),body .wp-site-blocks textarea,body .wp-site-blocks select{background-color:var(--wp--preset--color--base);color:var(--wp--preset--color--contrast);border:1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 30%, transparent);} .wp-site-blocks input[type="submit"]:not(.wp-element-button),.wp-site-blocks button[type="submit"]:not(.wp-element-button){background-color:var(--wp--preset--color--accent-2);color:var(--wp--preset--color--base);border-width:0;padding:12px 30px;font-family:inherit;font-size:var(--wp--preset--font-size--medium, 1rem);line-height:inherit;cursor:pointer;}</style>
+<style id="wp-custom-css">
+#main-nav .navbar{
+	background:#333;
+}
+table:not(.shop_table):not(.group_table)>tbody>tr:hover>td, table:not(.shop_table):not(.group_table)>tbody>tr:hover>th {
+    background-color: #1a7ec9 !important;
+}
+.woocommerce #content .quantity, .woocommerce .quantity, .woocommerce-page #content .quantity, .woocommerce-page .quantity {
+    width: 160px !important;
+}
+.quantity input.qty {
+    width: 70px !important;
+}
+footer {
+    display: none;
+}
+
+::-webkit-scrollbar {
+width: 10px;
+}
+::-webkit-scrollbar-track {
+background: #F8F8F8;
+}
+::-webkit-scrollbar-thumb {
+background: #1a7ec9;
+}
+::-webkit-scrollbar-thumb:hover {
+Background: #E5cdbc
+}
+</style>
+<style id="site-designer-logo-constraints">
+			.wp-block-site-logo.is-default-size img {
+				width: auto;
+				height: auto;
+				max-width: 180px;
+				max-height: 80px;
+			}
+			.wp-block-site-logo img {
+				height: auto;
+			}
+		</style>
+<style data-type="vc_custom-css" type="text/css">col {
+
+    width: 22.5%;
+
+}
+
+@media only screen and (max-width: 1023px) {
+
+.resp_table .wpb_wrapper{
+
+    overflow-x:scroll;
+
+}
+
+}</style><style data-type="vc_shortcodes-custom-css" type="text/css">.vc_custom_1416716073515{margin-bottom: 0px !important;}.vc_custom_1414920754627{margin-bottom: 0px !important;padding-top: 60px !important;padding-bottom: 60px !important;}.vc_custom_1412697251983{padding-top: 20px !important;}</style><noscript><style> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript> </head>
+<body class="wp-singular page-template-default page page-id-4425 wp-theme-applay theme-applay wpb-js-composer js-comp-ver-6.13.0 vc_responsive">
+<a class="top-anchor" id="top"></a>
+<div id="body-wrap">
+<div id="wrap">
+<header>
+<div class="dark-div" data-offset-top="280" data-spy="affix" id="main-nav">
+<nav class="navbar navbar-inverse" role="navigation">
+<div class="container">
+<div class="navbar-header">
+<a class="logo" href="../" title="What is ISM-1485 and how to implement"><img alt="What is ISM-1485 and how to implement" src="../wp-content/uploads/2024/10/logo.png"/></a>
+<a class="logo sticky" href="../" title="What is ISM-1485 and how to implement"><img alt="What is ISM-1485 and how to implement" src="../wp-content/uploads/2024/10/logo.png"/></a>
+</div>
+<div class="main-menu hidden-xs">
+<ul class="nav navbar-nav navbar-right">
+<li class="main-menu-item menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page menu-item-home" id="nav-menu-item-4089"><a class="menu-link main-menu-link" href="../">Home <span class="menu-description">Showcase</span></a></li>
+<li class="main-menu-item menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children parent dropdown" id="nav-menu-item-4107"><a class="menu-link dropdown-toggle disabled main-menu-link" data-toggle="dropdown" href="../quick-audit/">Doco <span class="menu-description">Presentations</span></a>
+<ul class="dropdown-menu menu-depth-1">
+<li class="sub-menu-item menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4105"><a class="menu-link sub-menu-link" href="../quick-audit/">Quick Audit </a></li>
+<li class="sub-menu-item menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4094"><a class="menu-link sub-menu-link" href="../sitewide-audit/">Sitewide Audit </a></li>
+<li class="sub-menu-item menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4104"><a class="menu-link sub-menu-link" href="../deployment/">Deployment via Configuration Manager </a></li>
+</ul>
+</li>
+<li class="main-menu-item menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current_page_ancestor menu-item-has-children parent dropdown" id="nav-menu-item-4233"><a class="menu-link dropdown-toggle disabled main-menu-link" data-toggle="dropdown" href="../application-control/">Essential <span class="menu-description">Eight</span></a>
+<ul class="dropdown-menu menu-depth-1">
+<li class="sub-menu-item menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children parent dropdown-submenu" id="nav-menu-item-4234"><a class="menu-link sub-menu-link" href="../application-control/">Application Control </a>
+<ul class="dropdown-menu menu-depth-2">
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4242"><a class="menu-link sub-menu-link" href="../ism-0843/">ISM-0843 </a></li>
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4229"><a class="menu-link sub-menu-link" href="../ism-1870/">ISM-1870 </a></li>
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4241"><a class="menu-link sub-menu-link" href="../ism-1657/">ISM-1657 </a></li>
+</ul>
+</li>
+<li class="sub-menu-item menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children parent dropdown-submenu" id="nav-menu-item-4280"><a class="menu-link sub-menu-link" href="../user-application-hardening/">User Application Hardening </a>
+<ul class="dropdown-menu menu-depth-2">
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4283"><a class="menu-link sub-menu-link" href="../ism-1654/">ISM-1654 </a></li>
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4305"><a class="menu-link sub-menu-link" href="../ism-1486/">ISM-1486 </a></li>
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-4425 current_page_item" id="nav-menu-item-4457"><a class="menu-link sub-menu-link" href="../ism-1485/">ISM-1485 </a></li>
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4328"><a class="menu-link sub-menu-link" href="../ism-1585/">ISM-1585 </a></li>
+</ul>
+</li>
+<li class="sub-menu-item menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children parent dropdown-submenu" id="nav-menu-item-4332"><a class="menu-link sub-menu-link" href="../office-macros/">Restrict Office Macros </a>
+<ul class="dropdown-menu menu-depth-2">
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4339"><a class="menu-link sub-menu-link" href="../ism-1671/">ISM-1671 </a></li>
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4338"><a class="menu-link sub-menu-link" href="../ism-1488/">ISM-1488 </a></li>
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4347"><a class="menu-link sub-menu-link" href="../ism-1672/">ISM-1672 </a></li>
+<li class="sub-menu-item menu-item-depth-2 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4346"><a class="menu-link sub-menu-link" href="../ism-1489/">ISM-1489 </a></li>
+</ul>
+</li>
+<li class="sub-menu-item menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4408"><a class="menu-link sub-menu-link" href="../patch-operating-systems/">Patch Operating Systems </a></li>
+</ul>
+</li>
+<li class="main-menu-item menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-5855"><a class="menu-link main-menu-link" href="../downloads/">Downloads <span class="menu-description">Free</span></a></li>
+<li class="main-menu-item menu-item-depth-0 sub-menu-left menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-3136"><a class="menu-link main-menu-link" href="../contact/">Contact <span class="menu-description">Us</span></a></li>
+<li class="main-menu-item menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page" id="nav-menu-item-4202"><a class="menu-link main-menu-link" href="../terms-of-service-agreement/">ABN 90 687 167 817 <span class="menu-description">SECURE8 PTY LTD</span></a></li>
+</ul>
+</div>
+<button class="mobile-menu-toggle visible-xs" type="button">
+<span class="sr-only">Menu</span>
+<i class="fa fa-bars"></i>
+</button>
+</div>
+</nav>
+</div><div class="custom-header-content">
+<style>
+
+        h1, h2, h3 {
+
+            color: #333;
+
+        }
+
+        table {
+
+            width: 100%;
+
+            border-collapse: collapse;
+
+            margin: 20px 0;
+
+        }
+
+        table, th, td {
+
+            border: 1px solid #ddd;
+
+        }
+
+        th, td {
+
+            padding: 10px;
+
+            text-align: left;
+
+        }
+
+        th {
+
+            background-color: #f8f8f8;
+
+        }
+
+        .note {
+
+            background-color: #fefbd8;
+
+            border-left: 5px solid #ffeb3b;
+
+            padding: 10px;
+
+            margin: 20px 0;
+
+        }
+
+
+
+    </style>
+</div> </header>
+<div class="top-sidebar">
+<div class="container">
+<div class="row">
+</div>
+</div>
+</div>
+<div id="body">
+<div class="container">
+<div class="content-pad-4x">
+<div class="row">
+<div class="col-md-12" id="content" role="main">
+<article class="single-page-content">
+<section class="wpb-content-wrapper"><div class="ia_row ia_full_row">
+<div class="vc_row wpb_row vc_row-fluid vc_custom_1416716073515 mpc-row"><div class="wpb_column vc_column_container vc_col-sm-12 mpc-column" data-column-id="mpc_column-746af0fda39aa68"><div class="vc_column-inner"><div class="wpb_wrapper">
+<div class="wpb_text_column wpb_content_element">
+<div class="wpb_wrapper">
+</div>
+</div>
+</div></div></div></div> </div>
+<div class="ia_row">
+<div class="vc_row wpb_row vc_row-fluid vc_custom_1414920754627 mpc-row"><div class="wpb_column vc_column_container vc_col-sm-6 mpc-column" data-column-id="mpc_column-176af0fda39af8f"><div class="vc_column-inner vc_custom_1412697251983"><div class="wpb_wrapper"><div class="mpc-textblock mpc-init" id="mpc_textblock-316af0fda39acce"></div> <div class="ia-heading ia-heading-heading_4807 heading-align-left" data-delay="0">
+<h2 class="h1">
+
+                	ISM-1485 – <span class="main-color-1">Technical Resolution Guidance</span> </h2>
+<div class="clearfix"></div>
+</div>
+<div class="vc_empty_space" style="height: 9px"><span class="vc_empty_space_inner"></span></div>
+<div class="wpb_raw_code wpb_content_element wpb_raw_html resp_table">
+<div class="wpb_wrapper">
+<div>
+<section>
+<h2>What is ISM-1485?</h2>
+<p>Web browsers do not process web advertisements from the internet.</p>
+</section>
+<section>
+<h2>Background</h2>
+<p>When users visit a webpage containing advertisements, the browser fetches the ad content from the server hosting it and displays it on the page. This process typically includes loading JavaScript code, images, or other media files that form the ad. <br/> Many browsers also offer ad-blocking features or extensions, allowing users to filter out advertisments.</p>
+</section>
+<section>
+<h2>Applicability</h2>
+<p>This control is relevant to the following:</p>
+<ul>
+<li>Maturity Level 1, 2, and 3 Controls</li>
+</ul>
+</section>
+<section>
+<h2>Evaluation Results</h2>
+<table>
+<tr><th>Status</th><th>Description</th></tr>
+<tr><td>Effective</td><td>Web browsers are installed and is able to prevent more then 80% of advertisment providers. A green score indicates a satisfactory level of protection.</td></tr> <tr><td>Ineffective</td><td>Web browser are installed and the test is not able to prevent more then 80% of advertisment providers.</td></tr> <tr><td>Not Applicable</td><td>Web browser are not installed on this device.</td></tr>
+</table>
+</section>
+<section>
+<h2>Testing Parameters</h2>
+<p>SecurE8 Auditor verifies which advertisment providers are permitted by running the adblocker tester on this page accross each common browser. The results during testing are saved as an artifact for you to review.<br/>The following browsers are supported:</p> <table>
+<tr>
+<th>Make</th>
+<th>Browser</th>
+<th>Versions</th>
+</tr>
+<tr><td>Google</td><td>Chrome</td><td>*</td></tr> <tr><td>Microsoft</td><td>Edge</td><td>*</td></tr> <tr><td>Mozilla</td><td>Firefox</td><td>*</td></tr> <tr><td>Brave Software</td><td>Brave</td><td>*</td></tr>
+</table> </section>
+<section>
+<h2>Remediation Steps</h2>
+<p><strong>Method 1</strong> Install an AdBlocker extension on each browser.</p>
+<p><strong>Method 2</strong> Perform blocking at the internet gateway.</p>
+</section>
+<section>
+<h2>Validation Process</h2>
+<p>Validate ad blocking effectivness by using the tester on this right side of this page.</p>
+</section>
+<div class="note">
+<h3>Risk Consideration</h3>
+<p>This control's risk posture balances user experience, privacy, and security, addressing risks like malvertising, privacy concerns, and ad-blocking limits, with mitigations such as ad-blocking, privacy settings, and secure browsing.</p>
+</div>
+</div>
+</div>
+</div>
+</div></div></div><div class="wpb_column vc_column_container vc_col-sm-6 mpc-column" data-column-id="mpc_column-726af0fda39c3b3"><div class="vc_column-inner"><div class="wpb_wrapper">
+<div class="wpb_raw_code wpb_content_element wpb_raw_html">
+<div class="wpb_wrapper">
+<div class="browser_detect_container">
+<div class="icon chrome"></div>
+<div class="icon safari"></div>
+<div class="icon firefox"></div>
+<div class="icon edge"></div>
+</div>
+<style>
+.browser_detect_container {
+    text-align: center;
+}
+.browser_detect_container .icon {
+  display: inline-block;
+  filter: grayscale(100%);
+  height: 6rem;
+  position: relative;
+  transition: all 0.3s ease-out;
+  width: 6rem;
+}
+.browser_detect_container .icon:after {
+  border-radius: 50%;
+  bottom: 2rem;
+  content: "";
+  height: 0.5rem;
+  left: 20%;
+  position: absolute;
+  width: 60%;
+}
+.browser_detect_container .icon.active {
+  animation-name: hover;
+  filter: grayscale(0%);
+}
+.browser_detect_container .icon.active:after {
+  animation-name: hoverShadow;
+}
+.browser_detect_container .icon.active,
+.browser_detect_container .icon.active:after {
+  animation-duration: 0.25s;
+  animation-timing-function: ease-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+.browser_detect_container .icon.chrome {
+  background-image: url("https://secure8.app/wp-content/uploads/2014/09/chrome-512.webp");
+  background-repeat: no-repeat;
+  background-size: 6rem 6rem;
+}
+.browser_detect_container .icon.safari {
+  background-image: url("https://cdn4.iconfinder.com/data/icons/social-media-logos-6/512/40-safari_browser-512.png");
+  background-repeat: no-repeat;
+  background-size: 6rem 6rem;
+}
+.browser_detect_container .icon.firefox {
+  background-image: url("https://secure8.app/wp-content/uploads/2014/09/firefox_browser-512.webp");
+  background-repeat: no-repeat;
+  background-size: 6rem 6rem;
+}
+.browser_detect_container .icon.msie,
+.browser_detect_container .icon.edge {
+  background-image: url("https://secure8.app/wp-content/uploads/2014/09/edge-512.webp");
+  background-repeat: no-repeat;
+  background-size: 6rem 6rem;
+}
+
+@keyframes hover {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-1.5rem);
+  }
+}
+
+@keyframes hoverShadow {
+  from {
+    bottom: 2rem;
+    left: 20%;
+    width: 60%;
+  }
+  to {
+    bottom: 0.6rem;
+    left: 25%;
+    width: 50%;
+  }
+}
+
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+var browserName = (function (agent) {
+  switch (true) {
+    case agent.indexOf("edge") > -1:
+      return "MS Edge";
+    case agent.indexOf("edg/") > -1:
+      return "Edge";
+    case agent.indexOf("opr") > -1 && !!window.opr:
+      return "Opera";
+    case agent.indexOf("chrome") > -1 && !!window.chrome:
+      return "Chrome";
+    case agent.indexOf("trident") > -1:
+      return "MS IE";
+    case agent.indexOf("firefox") > -1:
+      return "Firefox";
+    case agent.indexOf("safari") > -1:
+      return "Safari";
+    default:
+      return "other";
+  }
+})(window.navigator.userAgent.toLowerCase());
+
+//document.querySelector("h1").innerText = "You are using " + browserName + " browser";
+console.log("You are using " + browserName);
+
+$("div.icon." + browserName.toLowerCase()).addClass("active");
+
+</script>
+</div>
+</div>
+<div class="wpb_raw_code wpb_content_element wpb_raw_html">
+<div class="wpb_wrapper">
+<p>The following is a live on screen ad-blocker test. SecurE8 will capture these results and provide them in the Essential Eight report.</p>
+<style type="text/css">
+    	._sticky , .removeclassi{
+    		display: none !important;
+    	}
+    </style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+		var my_ajax_object = { ajax_url: '#' };
+	</script>
+<script defer="" src="../wp-content/plugins/AdBlocker/toolz/js/adblock.js"></script>
+<link href="../wp-content/plugins/AdBlocker/toolz/css/adblock.css" rel="stylesheet"/>
+<div class="custom-shortcode-wrapper">
+<div aria-hidden="true" aria-labelledby="dlg_reports-title" class="dialog" data-a11y-dialog="dlg_reports" id="dlg_reports">
+<div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+<div class="dialog-content">
+<header>
+<h3 id="dlg_reports-title">Latest Test Results</h3>
+<button data-a11y-dialog-hide="">
+<svg class="w-6 h-6" fill="none" id="close-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</header>
+<section style="width:100%">
+<p>Below is a preview of your last 10 test results.<br/> You can download the full report for sharing </p>
+<div class="r_wrap grid"> </div>
+</section>
+<footer> <button data-a11y-dialog-hide=""> Close </button> </footer>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="dlg_compatibility-title" class="dialog" data-a11y-dialog="dlg_compatibility" id="dlg_compatibility">
+<div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+<div class="dialog-content">
+<header>
+<h3 id="dlg_compatibility-title">Compatibility Table</h3>
+<button data-a11y-dialog-hide="">
+<svg class="w-6 h-6" fill="none" id="close-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"> </path>
+</svg>
+</button>
+</header>
+<section>
+<div>
+<div class="card _pb-2">
+<p> The test relies on JavaScript, it can encounter problems due to browser limitations and varying solution approaches.<br/> Below you'll find browser-adblock solutions that have been validated and tested to work effectively </p>
+<b class="_txt-red"><i>You will not see any ads and no trackers will be activated </i></b> <b class="_txt-blue"><i>A configuration with multiple solutions at the same time can lead to false positives.</i></b>
+<h5> <b class="_txt-orange"><i>While some browser+adblock solutions may not be supported by this test it's important to note that this does not imply they are not effective or reliable</i></b> </h5>
+</div>
+<div class="card _bg-bg3 _mt-2">
+<div class="row _ta-center">
+<div>Adblock Solution </div>
+<div>Browser-Platform</div>
+</div>
+<hr/>
+<div class="row">
+<div data-th="solution (type)">
+<span class="rwd-table-t">
+<svg height="20" version="1.1" viewbox="0 0 33.867 33.867" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.388.064C14.763.52 13.48 2.19 12 2.994 9.23 4.502 3.978 3.643 2.772 7.1c-.609 1.747-.323 3.857-.323 5.678.003 6.818 1.869 13.956 7.744 18.06 1.934 1.35 5.28 3.586 7.744 2.902 9.279-2.574 13.422-11.506 13.422-20.446 0-2.264.628-5.585-.92-7.457-1.564-1.897-4.916-1.365-7.082-2.213-1.937-.756-4.94-4.129-6.969-3.56Z" fill="#0280ff" stroke="none" stroke-width="1"></path>
+</svg>
+                              NextDNS (DNS)
+                           </span>
+<br/>
+<p> Can be used in combo with ublock-origin or adguard adblocker. Test doesn't work properly if blocking page feature of NextDNS is enabled </p>
+</div>
+<div>
+<div class="badges">
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 brave-macos
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 safari-macos
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 safari-ios
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 chrome-android
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 firefox-macos
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 edge-windows
+                              </span>
+<span class="light-red">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M18 6l-12 12"></path>
+<path d="M6 6l12 12"></path>
+</svg>
+                                 with-blocking-page-feature
+                              </span>
+</div>
+</div>
+</div>
+<hr/>
+<div class="row">
+<div data-th="solution (type)">
+<span class="rwd-table-t">
+<svg height="20" version="1.1" viewbox="0 0 33.867 33.867" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.002 33.555c-1.164-.738-4.932-4.154-6.613-5.995-4.648-5.09-6.945-9.74-7.64-15.467-.166-1.378-.168-4.79-.002-6.309.114-1.045.575-4.113.73-4.854.077-.37.135-.344 1.252.57.453.372 1.184.854 1.627 1.074.75.373.884.402 2.037.446 1.067.041 1.391.009 2.38-.239 1.408-.352 3.015-.954 5.311-1.99L16.84 0l.714.356c3.273 1.63 6.017 2.457 8.225 2.48 1.928.02 3.12-.393 4.446-1.543.933-.809.93-.811 1.25.905 1.107 5.924 1.024 10.055-.279 14.009-.463 1.404-1.963 4.478-2.933 6.01-.91 1.437-2.277 3.256-3.607 4.796-1.761 2.041-5.234 5.33-6.872 6.51-.624.449-1.11.458-1.781.032zm1.865-4.1c1.198-1.009 3.213-2.945 3.172-3.049-.055-.14-3.867-3.452-7.863-6.83a768.36 768.36 0 0 1-5.967-5.09c-2.181-1.894-2.566-2.192-2.68-2.078-.105.106.266 1.593.757 3.03 1.496 4.379 4.162 8.022 9.57 13.077 1.02.954 1.903 1.735 1.961 1.735.058 0 .53-.358 1.05-.796zm7.317-10.165C25.124 19.192 8.473 8.138 6.04 6.58c-.912-.584-1.277-.765-1.334-.663-.109.195-.318 2.435-.349 3.737-.02.855.01 1.095.14 1.178.09.058 1.3.558 2.688 1.112 3.207 1.281 10.1 4.151 14.427 6.007 3.19 1.368 3.711 1.564 3.572 1.339zm3.64-5.223c.362-1.013.46-2.067.464-5.006.003-2.345-.026-2.945-.147-3.046-.113-.093-.298-.09-.74.012-.97.226-3.467.168-4.877-.111-1.585-.314-3.378-.887-5.146-1.643-.782-.335-1.473-.608-1.535-.607-.248.007-1.704.73-1.704.846 0 .154 1.586 1.421 4.827 3.855 4.997 3.754 8.385 6.201 8.54 6.17.088-.016.23-.228.318-.47z" fill="#df6852" fill-opacity="1" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round" stroke-width=".529"></path>
+</svg>
+                              Blokada (Adblock App)
+                           </span>
+<br/>
+<p> </p>
+</div>
+<div>
+<div class="badges">
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 chrome-android
+                              </span>
+</div>
+</div>
+</div>
+<hr/>
+<div class="row">
+<div data-th="solution (type)">
+<span class="rwd-table-t">
+<svg fill="#FB542B" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="m15.68 0 2.096 2.38s1.84-.512 2.709.358c.868.87 1.584 1.638 1.584 1.638l-.562 1.381.715 2.047s-2.104 7.98-2.35 8.955c-.486 1.919-.818 2.66-2.198 3.633a186.42 186.42 0 0 1-4.293 2.916c-.409.256-.92.692-1.38.692-.46 0-.97-.436-1.38-.692a185.796 185.796 0 0 1-4.293-2.916c-1.38-.973-1.712-1.714-2.197-3.633-.247-.975-2.351-8.955-2.351-8.955l.715-2.047-.562-1.381s.716-.768 1.585-1.638c.868-.87 2.708-.358 2.708-.358L8.321 0h7.36zm-3.679 14.936c-.14 0-1.038.317-1.758.69-.72.373-1.242.637-1.409.742-.167.104-.065.301.087.409.152.107 2.194 1.69 2.393 1.866.198.175.489.464.687.464.198 0 .49-.29.688-.464.198-.175 2.24-1.759 2.392-1.866.152-.108.254-.305.087-.41-.167-.104-.689-.368-1.41-.741-.72-.373-1.617-.69-1.757-.69zm0-11.278s-.409.001-1.022.206-1.278.46-1.584.46c-.307 0-2.581-.434-2.581-.434S4.119 7.152 4.119 7.849c0 .697.339.881.68 1.243l2.02 2.149c.192.203.59.511.356 1.066-.235.555-.58 1.26-.196 1.977.384.716 1.042 1.194 1.464 1.115.421-.08 1.412-.598 1.776-.834.364-.237 1.518-1.19 1.518-1.554 0-.365-1.193-1.02-1.413-1.168-.22-.15-1.226-.725-1.247-.95-.02-.227-.012-.293.284-.851.297-.559.831-1.304.742-1.8-.089-.495-.95-.753-1.565-.986-.615-.232-1.799-.671-1.947-.74-.148-.068-.11-.133.339-.175.448-.043 1.719-.212 2.292-.052.573.16 1.552.403 1.632.532.079.13.149.134.067.579-.081.445-.5 2.581-.541 2.96-.04.38-.12.63.288.724.409.094 1.097.256 1.333.256s.924-.162 1.333-.256c.408-.093.329-.344.288-.723-.04-.38-.46-2.516-.541-2.961-.082-.445-.012-.45.067-.579.08-.129 1.059-.372 1.632-.532.573-.16 1.845.009 2.292.052.449.042.487.107.339.175-.148.069-1.332.508-1.947.74-.615.233-1.476.49-1.565.986-.09.496.445 1.241.742 1.8.297.558.304.624.284.85-.02.226-1.026.802-1.247.95-.22.15-1.413.804-1.413 1.169 0 .364 1.154 1.317 1.518 1.554.364.236 1.355.755 1.776.834.422.079 1.08-.4 1.464-1.115.384-.716.039-1.422-.195-1.977-.235-.555.163-.863.355-1.066l2.02-2.149c.341-.362.68-.546.68-1.243 0-.697-2.695-3.96-2.695-3.96s-2.274.436-2.58.436c-.307 0-.972-.256-1.585-.461-.613-.205-1.022-.206-1.022-.206z"></path>
+</svg>
+                              Brave Browser (in-built AdBlocker)
+                           </span>
+<br/>
+<p> </p>
+</div>
+<div>
+<div class="badges">
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 macos
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 ios
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 android
+                              </span>
+</div>
+</div>
+</div>
+<hr/>
+<div class="row">
+<div data-th="solution (type)">
+<span class="rwd-table-t">
+<svg fill="#68BC71" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 0C8.249 0 3.725.861 0 2.755 0 6.845-.051 17.037 12 24 24.051 17.037 24 6.845 24 2.755 20.275.861 15.751 0 12 0zm-.106 15.429L6.857 9.612c.331-.239 1.75-1.143 2.794.042l2.187 2.588c.009-.001 5.801-5.948 5.815-5.938.246-.22.694-.503 1.204-.101l-6.963 9.226z"></path>
+</svg>
+                              AdGuard AdBlocker (Browser Extension)
+                           </span>
+<br/>
+<p> </p>
+</div>
+<div>
+<div class="badges">
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 safari-ios
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 safari-macos
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 brave-macos
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 edge-windows11
+                              </span>
+</div>
+</div>
+</div>
+<hr/>
+<div class="row">
+<div data-th="solution (type)">
+<span class="rwd-table-t">
+<svg fill="#68BC71" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 0C8.249 0 3.725.861 0 2.755 0 6.845-.051 17.037 12 24 24.051 17.037 24 6.845 24 2.755 20.275.861 15.751 0 12 0zm-.106 15.429L6.857 9.612c.331-.239 1.75-1.143 2.794.042l2.187 2.588c.009-.001 5.801-5.948 5.815-5.938.246-.22.694-.503 1.204-.101l-6.963 9.226z"></path>
+</svg>
+                              AdGuard (Adblock App)
+                           </span>
+<br/>
+<p> This solution sets '500 Internal Server Error' on all requests and cannot be detected </p>
+</div>
+<div>
+<div class="badges">
+<span class="light-red">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M18 6l-12 12"></path>
+<path d="M6 6l12 12"></path>
+</svg>
+                                 500 Internal Server Error
+                              </span>
+</div>
+</div>
+</div>
+<hr/>
+<div class="row">
+<div data-th="solution (type)">
+<span class="rwd-table-t">
+<svg fill="#800000" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 0C7.502 3 6.002 3 1.5 3c0 15.002 0 15.002 10.5 21 10.5-5.998 10.5-5.998 10.5-21-4.498 0-5.998 0-10.5-3zM5.956 7.472h1.512v4.536c0 1.322.19 1.508 1.512 1.508 1.323 0 1.512-.19 1.512-1.512V7.472H12v.767a3.75 3.75 0 0 1 2.268-.767 3.79 3.79 0 0 1 3.776 3.78 3.79 3.79 0 0 1-3.78 3.775 3.765 3.764 0 0 1-2.684-1.133c-.464.77-1.315 1.133-2.6 1.133-2.079 0-3.024-.944-3.024-3.023zm8.308 1.512A2.254 2.254 0 0 0 12 11.252a2.254 2.254 0 0 0 2.268 2.264 2.254 2.254 0 0 0 2.264-2.268 2.254 2.254 0 0 0-2.268-2.264z"></path>
+</svg>
+                              uBlock Origin (Browser Extension)
+                           </span>
+<br/>
+<p> Firefox users affected by unknown issues. This can be temporarly fixed by using <b><i>@@*$redirect-rule</i></b> in 'My Filters' </p>
+</div>
+<div>
+<div class="badges">
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 kiwibrowser-android
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 brave-macos
+                              </span>
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 chrome-macos
+                              </span>
+<span class="light-orange">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M8 8a3.5 3 0 0 1 3.5 -3h1a3.5 3 0 0 1 3.5 3a3 3 0 0 1 -2 3a3 4 0 0 0 -2 4"></path>
+<path d="M12 19l0 .01"></path>
+</svg>
+                                 firefox-android
+                              </span>
+<span class="light-orange">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M8 8a3.5 3 0 0 1 3.5 -3h1a3.5 3 0 0 1 3.5 3a3 3 0 0 1 -2 3a3 4 0 0 0 -2 4"></path>
+<path d="M12 19l0 .01"></path>
+</svg>
+                                 firefox-macos
+                              </span>
+<span class="light-orange">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M8 8a3.5 3 0 0 1 3.5 -3h1a3.5 3 0 0 1 3.5 3a3 3 0 0 1 -2 3a3 4 0 0 0 -2 4"></path>
+<path d="M12 19l0 .01"></path>
+</svg>
+                                 firefox-linux(mint)
+                              </span>
+</div>
+</div>
+</div>
+<hr/>
+<div class="row">
+<div data-th="solution (type)">
+<span class="rwd-table-t">
+<svg enable-background="new 0 0 252 252" height="20" version="1.1" viewbox="0 0 252 252" width="20" x="0" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" y="0">
+<path clip-rule="evenodd" d="M0 126c0 69.6 56.5 126 126 126s126-56.4 126-126S195.6 0 126 0 0 56.4 0 126z" fill="#192e45" fill-rule="evenodd"></path>
+<g clip-rule="evenodd" fill-rule="evenodd">
+<path d="M23.9 96.6 16.8 111l9.6-13.4c0 .1-.6 19.3-.6 19.3l2.7-14.5c7.2 13.7 23.1 34.8 45.4 50.5 1.7 1.2 3.9 3.3 4.6 4.1 0 0 21.3 10.8 54.1-14.2.3-.2.7-.4 1-.6l.5.3 7.2 4.8c-2.5-.7-7.3-1.9-7.3-1.9-15.8 18.2-41.5 21.2-55.3 12-.6-.4-4 1-4.6 3-.4 1.1 0 2.3.5 3.2 2.8 5.2 7 4.7 5 10.8-1.4 3.3-3.4 6.5-5.6 9.5-4.6 6.2-11.8 11.7-11.1 15 32.6 40.2 106.1 34.6 134.1-1.3-.4-5.2-8.6-7.7-14.3-20.4 1.6.5 4 1.2 4 1.1 0-.1-6.8-11.1-7.1-12.2l4.4.3s-5.8-7.2-6-7.9l5.9-.8s-7.4-8.5-7.5-9.2l7.5 1.2-8.2-9.9h3.9l-4.6-6.7-37.3-14.7c-14.3-8.9-27-19.8-36.6-28.2l-19.3-9.4C63.3 79.4 46 79.9 35.4 82l6.8-11.6-9.9 11.8c-.6-.2-1.3-.4-1.3-.4l.7-15-3.3 14-4.5 15.8z" fill="#d2943b"></path>
+<path d="M28.4 80.8c-4.9-2.3-10.6 1-11.6 5.5-1.2 4.3 1.8 9.6 7.1 10.3 5-3.1 9.3-11.1 4.5-15.8z" fill="#ffcd86"></path>
+</g>
+<path clip-rule="evenodd" d="M101.2 69.9c-1.5-4.1-1.1-9.4 1-14.4 3-6.9 8.7-11.5 14.1-11.5 1.1 0 2.1.2 3.1.6 3.1-2.8 6.7-5.1 10.7-6.7 22-8.8 54.3 6.9 62.6 28.5 4 10.5 2.8 21.9-.6 32.4-2.8 8.6-13 21-9.2 30.3-1.5-.4-32.8-11-41.8-15.8-14.1-8.8-26.7-19.6-36.2-27.9l-.3-.3-32-15.2c-.4-.2-.8-.4-1.1-.6 4.4.2 21.9 2.3 29.7.6" fill="#ffd524" fill-rule="evenodd"></path>
+<ellipse cx="113.8" cy="60.4" fill="#fff" rx="13.6" ry="8.1" transform="rotate(-66.378 113.803 60.409)"></ellipse>
+<path d="M120.1 46.1c-5.3-2.3-12.4 2.2-15.9 10.1s-1.9 16.1 3.4 18.5c5.3 2.3 12.4-2.2 15.9-10.1s1.9-16.1-3.4-18.5zm.5 17.3c-2.8 6.3-8.1 10.1-11.8 8.5-3.8-1.7-4.6-8.1-1.8-14.5 2.8-6.3 8.1-10.1 11.9-8.5 3.7 1.7 4.5 8.2 1.7 14.5z" fill="#192e45"></path>
+</svg>
+                              Mullvad VPN (VPN)
+                           </span>
+<br/>
+<p> </p>
+</div>
+<div>
+<div class="badges">
+<span class="light-green">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M5 12l5 5l10 -10"></path>
+</svg>
+                                 edge-windows11
+                              </span>
+</div>
+</div>
+</div>
+<hr/>
+</div>
+</div>
+</section>
+<footer> <button data-a11y-dialog-hide=""> Close </button> </footer>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="dlg_support-title" class="dialog" data-a11y-dialog="dlg_support" id="dlg_support">
+<div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+<div class="dialog-content">
+<header>
+<h3 id="dlg_support-title">
+<svg class="icon icon-tabler icon-tabler-coffee" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M3 14c.83 .642 2.077 1.017 3.5 1c1.423 .017 2.67 -.358 3.5 -1c.83 -.642 2.077 -1.017 3.5 -1c1.423 -.017 2.67 .358 3.5 1"> </path>
+<path d="M8 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2"></path>
+<path d="M12 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2"></path>
+<path d="M3 10h14v5a6 6 0 0 1 -6 6h-2a6 6 0 0 1 -6 -6v-5z"></path>
+<path d="M16.746 16.726a3 3 0 1 0 .252 -5.555"></path>
+</svg>
+                  Support me 
+               </h3>
+<button data-a11y-dialog-hide="">
+<svg class="w-6 h-6" fill="none" id="close-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"> </path>
+</svg>
+</button>
+</header>
+<section>
+<div class="grid">
+<div>
+<h2 class="_f-center">Thank you!</h2>
+</div>
+<div>
+<p> Until now, the number of people who got interested in my projects went way beyond my expectations, I'm so happy to see it grow daily! <br/> If you use any of them or find them valuable, I'll be grateful for your support! </p>
+</div>
+<br/><br/>
+<div>
+<h3>
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M13.867 9.75c-.246 -.48 -.708 -.769 -1.2 -.75h-1.334c-.736 0 -1.333 .67 -1.333 1.5c0 .827 .597 1.499 1.333 1.499h1.334c.736 0 1.333 .671 1.333 1.5c0 .828 -.597 1.499 -1.333 1.499h-1.334c-.492 .019 -.954 -.27 -1.2 -.75"> </path>
+<path d="M12 7v2"></path>
+<path d="M12 15v2"></path>
+<path d="M6 6l1.5 1.5"></path>
+<path d="M16.5 16.5l1.5 1.5"></path>
+</svg>
+                        Free 
+                     </h3>
+</div>
+<div>
+<p>You can support me for free in these ways : </p>
+<br/>
+<p class="_d-flex" style="align-items:center">
+<svg class="icon icon-tabler icon-tabler-share" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<circle cx="6" cy="12" r="3"></circle>
+<circle cx="18" cy="6" r="3"></circle>
+<circle cx="18" cy="18" r="3"></circle>
+<line x1="8.7" x2="15.3" y1="10.7" y2="7.3"></line>
+<line x1="8.7" x2="15.3" y1="13.3" y2="16.7"></line>
+</svg>
+                          Share the projects with others (friends, family or community)
+                     </p>
+<p class="_d-flex" style="align-items:center">
+<svg class="icon icon-tabler icon-tabler-star" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 17.75l-6.172 3.245l1.179 -6.873l-5 -4.867l6.9 -1l3.086 -6.253l3.086 6.253l6.9 1l-5 4.867l1.179 6.873z"> </path>
+</svg>
+                          Star and follow my projects 
+                     </p>
+<p class="_d-flex" style="align-items:center">
+<svg class="icon icon-tabler icon-tabler-brand-github" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"> </path>
+</svg>
+                          Contribute by opening issues or making PRs
+                     </p>
+</div>
+<br/><br/>
+<div>
+<h3>
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"> </path>
+<path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25"> </path>
+<path d="M12.5 15.5l2 2"></path>
+<path d="M15 13l2 2"></path>
+</svg>
+                        Donations 
+                     </h3>
+</div>
+<div>
+<p> Some of my projects incur costs to stay online. While I can manage these expenses, your support is greatly appreciated. If you'd like to contribute, you can do so here: </p>
+<br/>
+<a class="btn btn-red" href="https://ko-fi.com/d3ward" id="kofi-link" style="--red:#FF5872" target="_blank">
+<svg version="1.1" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.407 9.597c-.612-3.214-3.847-3.614-3.847-3.614H3.072c-.478 0-.537.628-.537.628s-.065 5.764-.018 9.303c.13 1.908 2.048 2.103 2.048 2.103s6.545-.018 9.474-.038c1.93-.336 2.124-2.02 2.104-2.939 3.446.189 5.876-2.228 5.264-5.443zM12.65 12.36c-.986 1.144-3.175 3.13-3.175 3.13s-.096.093-.246.017c-.06-.044-.085-.07-.085-.07-.351-.347-2.667-2.4-3.194-3.112-.562-.76-.824-2.125-.072-2.92.753-.794 2.379-.854 3.454.32 0 0 1.24-1.402 2.746-.757 1.507.645 1.45 2.37.572 3.392zm4.887.377c-.734.09-1.331.022-1.331.022V8.288h1.401s1.56.433 1.56 2.076c0 1.505-.78 2.099-1.63 2.373z" fill="#fff" fill-opacity="1" stroke="#030303" stroke-opacity="1" stroke-width="1"></path>
+<path d="M8.158 14.456c-2.353-2.2-2.67-2.643-2.675-3.737-.002-.653.098-.92.49-1.31.405-.402.655-.49 1.398-.49.752.001 1.1.129 1.645.605l.28.245.432-.324c.537-.403.996-.568 1.578-.565.862.003 1.598.542 1.832 1.34.153.523.105.93-.179 1.54-.158.34-.527.763-1.628 1.866-.783.785-1.559 1.535-1.724 1.666l-.3.239Z" fill="#ff2858" fill-opacity="1" fill-rule="evenodd" paint-order="stroke markers fill" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" stroke-width="7.559"></path>
+</svg>
+                        Support me on Ko-fi 
+                     </a>
+</div>
+</div>
+</section>
+<footer> <button data-a11y-dialog-hide=""> Close </button> </footer>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="dlg_settings-title" class="dialog" data-a11y-dialog="dlg_settings" id="dlg_settings">
+<div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+<div class="dialog-content">
+<header>
+<h3 id="dlg_settings-title">Settings</h3>
+<button data-a11y-dialog-hide="">
+<svg class="w-6 h-6" fill="none" id="close-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"> </path>
+</svg>
+</button>
+</header>
+<section>
+<div class="field">
+<div> <input checked="" class="toggle" id="collapseAll" name="toggle" type="checkbox"/><label for="collapseAll"> Collapse all</label><br/> <small>Click a category to toggle the url hosts list</small> </div>
+<div> <input checked="" class="toggle" id="showCF" name="toggle" type="checkbox"/><label for="showCF"> Cosmetic Filter</label><br/> </div>
+<div> <input checked="" class="toggle" id="showSL" name="toggle" type="checkbox"/><label for="showSL"> Ad Scripts Loading</label><br/> </div>
+</div>
+</section>
+<footer> <button data-a11y-dialog-hide=""> Close </button> </footer>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="dlg_faq-title" class="dialog" data-a11y-dialog="dlg_faq" id="dlg_faq">
+<div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+<div class="dialog-content">
+<header>
+<h3 id="dlg_faq-title">FAQ</h3>
+<button data-a11y-dialog-hide="">
+<svg class="w-6 h-6" fill="none" id="close-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"> </path>
+</svg>
+</button>
+</header>
+<section>
+<div class="better_r">
+<h2>How does it work?</h2>
+<b class="_txt-red"><i>You will not see any ads and no trackers will be activated </i></b><br/><br/>
+<div class="row keep-width">
+<div>
+<div class="card _h-100">
+<div class="_f-center">
+<svg fill="var(--green)" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c7.2 0 9 1.8 9 9s-1.8 9 -9 9s-9 -1.8 -9 -9s1.8 -9 9 -9z"></path>
+</svg>
+<svg fill="none" height="24" stroke="var(--green)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M9 12l2 2 4-4"></path>
+</svg>
+                                <b>Blocked</b>
+</div>
+                           If the connection to a host/script fails or a box is removed means the latter has been blocked by your ad-blocker 
+                        </div>
+</div>
+<div>
+<div class="card">
+<div class="_f-center">
+<svg fill="var(--red)" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c7.2 0 9 1.8 9 9s-1.8 9 -9 9s-9 -1.8 -9 -9s1.8 -9 9 -9z"></path>
+</svg>
+<svg fill="none" height="24" stroke="var(--red)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M10 10l4 4m0-4l-4 4"></path>
+</svg>
+                                <b>Not Blocked</b>
+</div>
+                           Connection to a host did not fail or box is not removed, means that your ad-blocker did not block it or doesn't work 
+                        </div>
+</div>
+</div>
+<p>After tests are completed , you get a liquid color ball with points.<br/> Points are calculated based on your tests for each category and type <br/> The color fits your points range <br/> Here a preview of 3 scenarios :</p>
+<div class="template_wrap row keep-width">
+<div>
+<div class="lt_cwrap lt_template" style="--liquid-color:var(--red);--liquid-percentage:10%">
+<div class="lt_circle">
+<div class="lt_wave"></div>
+</div>
+</div>
+</div>
+<div>
+<div class="lt_cwrap lt_template" style="--liquid-color:var(--orange);--liquid-percentage:0%">
+<div class="lt_circle">
+<div class="lt_wave"></div>
+</div>
+</div>
+</div>
+<div>
+<div class="lt_cwrap lt_template" style="--liquid-color:var(--green);--liquid-percentage:-30%">
+<div class="lt_circle">
+<div class="lt_wave"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="row keep-width">
+<div>
+<div class="lt_value_2 _bg-red"> Cmon , use an adblock or smth </div>
+</div>
+<div>
+<div class="lt_value_2 _bg-orange"> Ok, but you can do better </div>
+</div>
+<div>
+<div class="lt_value_2 _bg-green"> Great, you're ready to surf </div>
+</div>
+</div>
+<br/> The tests consist of 3 types 
+                  <ul style="list-style:disc">
+<li>Cosmetic Filter : Check if you are hiding/removing the empy boxes of ads, cookie policy etc. </li>
+<li>Script Loading : Check if you are blocking a possible ad script loading or trackers</li>
+<li>Host : Check if you block domains that provide trackers, analytics or ads</li>
+</ul>
+<br/>
+<hr/>
+<br/>
+<h3>I'm sure my ad-block solution is configured correctly, but the test does not work.</h3>
+<p> It would appear that your current configuration is not compatible with the type of checks carried out by this tool.<br/> However, please note that this does not mean that there is a lack of protection provided by the solution you have configured, such as an ad blocking extension, a VPN or a DNS.<br/> The limitations of JavaScript or the absence of certain features may prevent the test from being able to accurately determine the number of connections that are blocked.<br/> You will still receive an estimate of the percentage of connections that have been blocked/detected by this tool </p>
+<div class="_py-1">
+<button data-a11y-dialog-show="dlg_compatibility">
+<svg class="icon icon-tabler icon-tabler-info-square" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<line x1="12" x2="12.01" y1="8" y2="8"></line>
+<rect height="16" rx="2" width="16" x="4" y="4"></rect>
+<polyline points="11 12 12 12 12 16 13 16"></polyline>
+</svg>
+                        Check Compatibility
+                     </button>
+</div>
+<br/>
+<hr/>
+<br/>
+<h2>How I can have 100%</h2>
+<p> A green score indicates a satisfactory level of protection.<br/> There is no need to aim for a perfect score.<br/> However, if you are interested in achieving full 100% protection, you can use my d3Host List, which covers most of the tests on the site (excluding cosmetic filters and script loading). This should help to improve your score. </p>
+<div class="grid keep-width _mt-1">
+<div>
+<button class="btn-blue" id="d3H_txt">
+<svg class="icon icon-tabler icon-tabler-copy" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<rect height="12" rx="2" width="12" x="8" y="8"></rect>
+<path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path>
+</svg>
+                           d3Host List (TXT)
+                        </button>
+</div>
+<div>
+<button class="btn-blue" id="d3H_adblock">
+<svg class="icon icon-tabler icon-tabler-copy" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<rect height="12" rx="2" width="12" x="8" y="8"></rect>
+<path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path>
+</svg>
+                           d3Host List (ADBLOCK)
+                        </button>
+</div>
+</div>
+<br/>
+<hr/>
+<br/>
+<h2>My ad-blocking solutions</h2>
+<p> I use <a href="https://nextdns.io/" id="dnsfilter-link">DNSFilter</a> as main DNS resolver<br/> Great alternative for home consumer users <a href="https://nextdns.io/">NextDNS</a> Plus these combo on each platform : </p>
+<ul class="keep-ls">
+<li>Windows : Brave + ublock-Origin</li>
+<li>MacOS : Brave + ublock-Origin</li>
+<li>Android : Kiwi Browser + ublock-Origin</li>
+<li>iOS : Brave with built-in adblock enabled OR Safari + Adguard Extension</li>
+</ul>
+<div class="_cnt-grid-wrap"> <a class="btn" href="https://ublockorigin.com/">uBlock Origin </a> <a class="btn" href="https://adguard.com/it/adguard-ios/overview.html">Adguard for iOS</a> </div>
+                  Lists I recommend : 
+                  <ul class="keep-ls">
+<li><a href="https://github.com/hagezi/dns-blocklists">Hagezi - Ultimate List </a></li>
+<li>uBlock filters</li>
+<li><a href="https://adguard.com/kb/it/general/ad-filtering/adguard-filters/">Adguard Filters </a></li>
+</ul>
+<h2>Others test tools for your adblock </h2>
+<p> I created this project to quickly test my small list of most common hosts.<br/> I wanted to build something with a great design and user experience that was pretty straightforward for any type of user.<br/> There are other great tools that I use and would like to recommend </p>
+<div class="_cnt-grid-wrap"> <a class="btn" href="https://canyoublockit.com/" target="_blank">CanYouBlockIt</a> <a class="btn" href="https://ipleak.net/" target="_blank">IP Leak </a> <a class="btn" href="https://blockads.fivefilters.org/" target="_blank">Block Ads Test </a> <a class="btn" href="https://panopticlick.eff.org/" target="_blank">Browser Fingerprint by EEF</a> <a class="btn" href="http://raymondhill.net/ublock/tiles1.html" target="_blank">Adblock Testing by raymondhill</a> <a class="btn" href="http://raymondhill.net/ublock/popup.html" target="_blank">Popup Blocker by raymondhill</a> </div>
+</div>
+</section>
+<footer> <button data-a11y-dialog-hide=""> Close </button> </footer>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="dlg_changelog-title" class="dialog" id="dlg_changelog">
+<div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+<div class="dialog-content">
+<header>
+<h3 id="dlg_changelog-title">Toolz 3.1.2 </h3>
+<button data-a11y-dialog-hide="">
+<svg class="w-6 h-6" fill="none" id="close-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"> </path>
+</svg>
+</button>
+</header>
+<section>
+<div class="grid better_r">
+<div style="flex-direction:column;display:flex;gap:.5rem">
+<div class="card _mt-1 _p-1 _bg3 _shadowless">
+<h5>#Changelog 8/05/2024 </h5>
+<ul class="keep-ls">
+<li>Updated hosts list</li>
+<li>Removed some advertising hosts that were used for administration and not to serve ads.</li>
+<li>Added details for cosmetic and script tests</li>
+<li>Moved warning card for better UX</li>
+</ul>
+</div>
+<div class="card _mt-1 _p-1 _bg3 _shadowless">
+<h5>#Changelog 10/02/2024 </h5>
+<ul class="keep-ls">
+<li>Updated hosts list</li>
+<li>Added rules to .adblock file</li>
+<li>Removed partner.ads script </li>
+<li>Cosmetic and script tests set to 1 point each</li>
+<li>Improved hosts test with fake 404 page</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<footer> <button data-a11y-dialog-hide=""> Close </button> </footer>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="dlg_logs-title" class="dialog" data-a11y-dialog="dlg_logs" id="dlg_logs">
+<div class="dialog-overlay" data-a11y-dialog-hide=""></div>
+<div class="dialog-content">
+<header>
+<h3 id="dlg_logs-title">
+<svg class="icon icon-tabler icon-tabler-message-2-code" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 20l-3 -3h-2a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h10a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-2l-3 3"> </path>
+<path d="M10 9l-2 2l2 2"></path>
+<path d="M14 9l2 2l-2 2"></path>
+</svg>
+                    Logs
+               </h3>
+<button data-a11y-dialog-hide="">
+<svg class="w-6 h-6" fill="none" id="close-icon" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"> </path>
+</svg>
+</button>
+</header>
+<section>
+<div class="test_card">
+<div id="test_log"></div>
+</div>
+</section>
+<footer> <button data-a11y-dialog-hide=""> Cancel </button> <button class="btn-p" data-a11y-dialog-hide=""> Ok </button> </footer>
+</div>
+</div>
+<header class="_sticky">
+<nav>
+<div class="nav-overlay"></div>
+<a href="https://secure8audit.com.au/wp-content/plugins/AdBlocker/toolz/adblock.html">
+<svg fill="currentColor" height="24" viewbox="0 0 30 30" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.787 29.698c-2.052-1.173-5.508-4.364-7.216-6.664C1.848 18.021-.01 12.477 0 6.418c.005-2.713.165-3.071 1.69-3.776C4.147 1.507 6.935.68 9.827.23c1.967-.307 5.99-.307 7.956 0 3.814.594 8.5 2.205 9.35 3.213.455.542.53 1.201.442 3.903-.077 2.353-.264 3.7-.815 5.891-1.476 5.862-4.997 11.208-9.906 15.04-2.287 1.786-2.996 2.034-4.067 1.421zm1.748-1.842c1.52-1.031 3.765-3.136 5.155-4.832 3.852-4.703 6.089-10.982 6.098-17.124.002-1.364-.046-1.426-1.584-2.038-3.637-1.449-6.481-2.001-10.334-2.007-3.798-.005-6.664.524-10.19 1.88-1.704.655-1.86.837-1.86 2.174.001 6.13 2.232 12.383 6.111 17.13 1.785 2.184 5.173 5.16 5.874 5.16.123 0 .452-.154.73-.343zm-1.928-2.936c-1.83-1.503-4.388-4.402-5.077-5.754-.297-.58-.245-1.232.123-1.542.124-.105.656-.38 1.182-.61l.957-.418.583.537c1.743 1.606 4.489 1.874 6.446.63 1.317-.839 2.356-2.353 2.541-3.704.077-.558.086-.567.745-.712 2.384-.524 2.799-.212 2.118 1.595-1.327 3.523-3.821 7.049-6.765 9.563-1.57 1.34-1.703 1.36-2.853.415zm-6.975-9.816c-.599-.42-1.502-4.042-1.737-6.962-.174-2.17-.108-2.314 1.31-2.86 2.765-1.063 5.24-1.492 8.6-1.492 3.368 0 5.835.429 8.617 1.5 1.382.53 1.489.761 1.306 2.829-.18 2.044-.21 2.07-2.734 2.486-1.02.168-1.872.282-1.892.254a49.76 49.76 0 01-.46-.724c-2.405-3.834-7.973-3.35-9.713.846-.166.403-.277 1.065-.326 1.95l-.074 1.34-1.166.516c-1.321.585-1.342.589-1.73.317z"></path>
+</svg>
+</a>
+<ul>
+<li>  <img alt="" decoding="async" height="24" src="../wp-content/plugins/AdBlocker/toolz/assets/toolz/icon.svg" width="24"/>   Toolz - Home  </li>
+<li>
+<a data-a11y-dialog-show="dlg_support">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="M3 14c.83.642 2.077 1.017 3.5 1 1.423.017 2.67-.358 3.5-1 .83-.642 2.077-1.017 3.5-1 1.423-.017 2.67.358 3.5 1M8 3a2.4 2.4 0 00-1 2 2.4 2.4 0 001 2M12 3a2.4 2.4 0 00-1 2 2.4 2.4 0 001 2"></path>
+<path d="M3 10h14v5a6 6 0 01-6 6H9a6 6 0 01-6-6v-5zM16.746 16.726a3 3 0 10.252-5.555"></path>
+</svg>
+                       Support 
+                  </a>
+</li>
+<li>
+<a href="https://github.com/d3ward/toolz">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"> </path>
+</svg>
+                       GitHub 
+                  </a>
+<div class="nav-item theme-toggle">
+<span class="light-icon theme-icon">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"> </path>
+<path d="M17 4a2 2 0 0 0 2 2a2 2 0 0 0 -2 2a2 2 0 0 0 -2 -2a2 2 0 0 0 2 -2"> </path>
+<path d="M19 11h2m-1 -1v2"></path>
+</svg>
+</span>
+<span class="dark-icon theme-icon">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M14.828 14.828a4 4 0 1 0 -5.656 -5.656a4 4 0 0 0 5.656 5.656z"> </path>
+<path d="M6.343 17.657l-1.414 1.414"></path>
+<path d="M6.343 6.343l-1.414 -1.414"></path>
+<path d="M17.657 6.343l1.414 -1.414"></path>
+<path d="M17.657 17.657l1.414 1.414"></path>
+<path d="M4 12h-2"></path>
+<path d="M12 4v-2"></path>
+<path d="M20 12h2"></path>
+<path d="M12 20v2"></path>
+</svg>
+</span>
+</div>
+</li>
+</ul>
+<button aria-label="Nav menu" class="btn-p">
+<svg aria-hidden="true" version="1.1" viewbox="0 0 24 24">
+<line id="top" x1="2" x2="22" y1="4" y2="4"></line>
+<line id="middle-down" x1="2" x2="22" y1="12" y2="12"></line>
+<line id="middle-up" x1="2" x2="22" y1="12" y2="12"></line>
+<line id="bottom" x1="2" x2="22" y1="20" y2="20"></line>
+</svg>
+</button>
+</nav>
+</header>
+<main>
+<noscript>
+<div class="_bg-red _txt-white _radius _p-1 better_r _py-2 _mt-2">
+<h3>JavaScript is required to run this test. Please enable JavaScript in your browser settings.</h3>
+<style>#m_test{display:none}</style>
+</div>
+</noscript>
+<div id="m_test">
+<section>
+<div class="grid">
+<div>
+<div class="lt_wrap">
+<div class="lt_particles">
+<div class="p1">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="M18 8a3 3 0 010 6M10 8v11a1 1 0 01-1 1H8a1 1 0 01-1-1v-5"></path>
+<path d="M12 8h0l4.524-3.77A.9.9 0 0118 4.922v12.156a.9.9 0 01-1.476.692L12 14H4a1 1 0 01-1-1V9a1 1 0 011-1h8"></path>
+</svg>
+</div>
+<div class="p2">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="M4 18V6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2z"></path>
+<path d="M7 14l3-3 2 2 3-3 2 2"></path>
+</svg>
+</div>
+<div class="p3">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<circle cx="12" cy="5" r="2"></circle>
+<circle cx="5" cy="19" r="2"></circle>
+<circle cx="19" cy="19" r="2"></circle>
+<circle cx="12" cy="14" r="3"></circle>
+<path d="M12 7v4M6.7 17.8l2.8-2M17.3 17.8l-2.8-2"></path>
+</svg>
+</div>
+<div class="p4">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="M9 9V8a3 3 0 016 0v1M8 9h8a6 6 0 011 3v3a5 5 0 01-10 0v-3a6 6 0 011-3M3 13h4M17 13h4M12 20v-6M4 19l3.35-2M20 19l-3.35-2M4 7l3.75 2.4M20 7l-3.75 2.4"></path>
+</svg>
+</div>
+<div class="p5">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="M12 4L4 8l8 4 8-4-8-4M4 12l8 4 8-4M4 16l8 4 8-4"></path>
+</svg>
+</div>
+</div>
+<div class="lt_cwrap">
+<div class="lt_circle">
+<div class="lt_wave"></div>
+</div>
+<div class="lt_value"> </div>
+</div>
+</div>
+</div>
+<div class="_f-center">
+<button id="start_test">
+<svg class="icon icon-tabler icon-tabler-refresh-dot" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4"></path>
+<path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4"></path>
+<circle cx="12" cy="12" r="1"></circle>
+</svg>
+                          Re-test
+                     </button>
+</div>
+<div class="_f-center">
+<div class="card" id="adb_test_r">
+<span>
+<svg fill="none" height="24" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="M11 12a1 1 0 1 0 2 0 1 1 0 1 0-2 0"></path>
+<path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0"></path>
+</svg>
+                           Total : 
+                        </span>
+<span>
+<svg fill="none" height="24" stroke="var(--green)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M9 12l2 2 4-4"></path>
+</svg>
+</span>
+<span>
+<svg fill="none" height="24" stroke="var(--red)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M10 10l4 4m0-4l-4 4"></path>
+</svg>
+</span>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="_2-col">
+<button data-a11y-dialog-show="dlg_reports">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M12 8l0 4l2 2"></path>
+<path d="M3.05 11a9 9 0 1 1 .5 4m-.5 5v-5h5"></path>
+</svg>
+                     Results
+                  </button>
+<button data-a11y-dialog-show="dlg_faq">
+<svg class="prefix__icon prefix__icon-tabler prefix__icon-tabler-info-square" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="M12 8 12.01 8"></path>
+<rect height="16" rx="2" width="16" x="4" y="4"></rect>
+<path d="M11 12 12 12 12 16 13 16"></path>
+</svg>
+                     FAQ
+                  </button>
+<button data-a11y-dialog-show="dlg_logs">
+<svg class="prefix__icon prefix__icon-tabler prefix__icon-tabler-message-2-code" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="m12 20-3-3H7a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-2l-3 3"></path>
+<path d="m10 9-2 2 2 2M14 9l2 2-2 2"></path>
+</svg>
+                     Logs
+                  </button>
+<button data-a11y-dialog-show="dlg_settings">
+<svg class="prefix__icon prefix__icon-tabler prefix__icon-tabler-settings" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 0 0-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 0 0-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 0 0-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 0 0-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 0 0 1.066-2.573c-.94-1.543.826-3.31 2.37-2.37 1 .608 2.296.07 2.572-1.065z"></path>
+<path d="M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0"></path>
+</svg>
+                     Settings
+                  </button>
+</div>
+<div class="removeclassi">
+<div class="_bg-orange _txt-white _radius _p-1 better_r">
+<b>
+                        The test may not work as expected with some browser/blocker combinations.<br/> To ensure a smooth experience, please check the compatibility list before testing. <br/>
+<button data-a11y-dialog-show="dlg_compatibility">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<path d="m7 12 5 5L22 7M2 12l5 5m5-5 5-5"></path>
+</svg>
+                           Compatibility
+                        </button>
+<br/> I ask that you please refrain from reporting them directly to the browser or adblock solution provider.<br/> Instead, I encourage you to report problems directly to the Toolz project issues <br/>
+</b>
+<a class="btn" href="https://github.com/d3ward/toolz/issues/new/choose">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"> </path>
+</svg>
+                        Create issue on Toolz 
+                     </a>
+</div>
+</div>
+</section>
+<section class="page-active" id="adb_test">
+<div class="grid">
+<div>
+<hr/>
+</div>
+<div id="cf_wrap">
+<div class="test_card">
+<h5>
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<circle cx="12" cy="12" r="2"></circle>
+<path d="M22 12c-2.667 4.667-6 7-10 7s-7.333-2.333-10-7c2.667-4.667 6-7 10-7s7.333 2.333 10 7"></path>
+</svg>
+                             Cosmetic Filter 
+                        </h5>
+<div class="row keep-width">
+<div>
+<div class="test_block _aos" id="ct_static">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" stroke="none"></path>
+<rect height="14" rx="2" width="18" x="3" y="5"></rect>
+<path d="M7 15v-4a2 2 0 014 0v4m-4-2h4m6-4v6h-1.5a1.5 1.5 0 111.5-1.5"></path>
+</svg>
+                                   Static Ad 
+                                 <div class="textads adsbox banner_ads adbox ADBox AdBox adbox-wrapper adSocial" id="cts_test"> </div>
+</div>
+</div>
+<div>
+<div class="test_block _aos" id="ct_dynamic">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M11.933 5h-6.933v16h13v-8"></path>
+<path d="M14 17h-5"></path>
+<path d="M9 13h5v-4h-5z"></path>
+<path d="M15 5v-2"></path>
+<path d="M18 6l2 -2"></path>
+<path d="M19 9h2"></path>
+</svg>
+                                   Dynamic Ad 
+                                 <div id="ctd_test"></div>
+</div>
+</div>
+</div>
+<div>
+<details>
+<summary>Why Cosmetic Filter test fails?</summary>
+<div class="better_r _p-1">
+<p> If a cosmetic filter test fails, it simply means that the specific website being tested (in this case secure8.app) isn't included in any of adblock's rules or lists.<br/> It's important to note that this does not mean that cosmetic filtering fails on all websites.<br/> You can confirm this by visiting a popular, ad-rich site where you're unlikely to see any ad boxes.<br/> The purpose of this test is to assess the functionality of the blocking feature, not to determine its scope or coverage. By adding the following rules to your adblock solution, you may be able to solve the problem: </p>
+<pre>
+											<code>secure8.app##.adbox.banner_ads.adsbox
+secure8.app##.textads</code></pre>
+<b>Adding these rules could lead to a successful test result proving your adblock solution have that feature of blocking with cosmetic filters</b>
+</div>
+</details>
+</div>
+</div>
+</div>
+<div id="sl_wrap">
+<div class="test_card">
+<h5>
+<svg class="icon icon-tabler icon-tabler-script" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<path d="M17 20h-11a3 3 0 0 1 0 -6h11a3 3 0 0 0 0 6h1a3 3 0 0 0 3 -3v-11a2 2 0 0 0 -2 -2h-10a2 2 0 0 0 -2 2v8"> </path>
+</svg>
+                             Ad Scripts Loading 
+                        </h5>
+<div class="row keep-width">
+<div class="col-6">
+<div class="test_block _aos" id="sfa_1">
+                                 ads.js <script src="../wp-content/plugins/AdBlocker/toolz/js/widget/ads.js"></script>
+</div>
+</div>
+<div class="col-6">
+<div class="test_block _aos" id="sfa_2">
+                                 pagead.js <script src="../wp-content/plugins/AdBlocker/toolz/js/pagead.js"></script>
+</div>
+</div>
+</div>
+<div>
+<details>
+<summary>Why Ad Script Loading test fails??</summary>
+<div class="better_r _p-1">
+<p> Same as the cosmetic tests. If an ad script load test fails, it usually means that the specific website being tested isn't covered by any of adblock's rules or lists, especially for blocking ad-related scripts like my fake <code>ads.js</code><br/> However, this error doesn't indicate a general failure of ad script blocking on all websites.<br/> To check, you can visit a popular website known for its abundance of ads scripts.<br/> Chances are that you won't encounter any blocked ad scripts. It's important to understand that this test is designed to evaluate the functionality of ad script blocking, not its scope or effectiveness. To potentially fix the problem, consider adding the following rules to your adblock solution: </p>
+<pre><code>/pagead.js$domain=secure8.app
+/widget/ads.</code></pre>
+<b>Adding these rules could lead to a successful test result proving your adblock solution have that feature of blocking script loading</b>
+</div>
+</details>
+</div>
+</div>
+<hr/>
+</div>
+<div>
+<div class="test_wrapper" id="test"></div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="removeclassi">
+<div class="cnt _bg _radius _aos _py-1">
+<div class="grid">
+<div>Using <b><a href="https://tabler-icons.io/">Tabler Icons</a> (<a class="_txt" href="https://github.com/tabler/tabler-icons/blob/master/LICENSE">MIT</a>)</b> &amp; <b><a href="https://simpleicons.org/">simpleicons</a> (<a class="_txt" href="https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md">CC0-1.0</a>)</b> </div>
+<div> Designed and built with ♥ by <b><a href="https://secure8.app">Ursu Eduard (d3ward) </a></b> © 2024 </div>
+<div> Licensed under <b><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">[NC-SA-4.0]</a></b> </div>
+</div>
+</div>
+</footer>
+<button class="gt-link btn-p hidden" id="gt-link">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0h24v24H0z" fill="none" stroke="none"></path>
+<polyline points="7 11 12 6 17 11"></polyline>
+<polyline points="7 17 12 12 17 17"></polyline>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</div></div></div></div> </div>
+</section> </article>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="bottom-sidebar">
+<div class="container">
+<div class="row normal-sidebar">
+</div>
+</div>
+</div>
+<footer class="dark-div main-color-2-bg">
+<div class="footer-inner fixed-effect-inner">
+<div id="bottom-nav">
+<div class="container">
+<div class="row footer-content">
+<div class="copyright col-md-6">
+
+                                Applay WordPress Theme by Leafcolor ©                            </div>
+<nav class="col-md-6 footer-social">
+<ul class="list-inline pull-right social-list">
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+<div class="mobile-menu-wrap dark-div visible-xs">
+<a class="mobile-menu-toggle" href="#"><i class="fa fa-times"></i></a>
+<ul class="mobile-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-4089" id="menu-item-4089"><a href="../">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children parent menu-item-4107" id="menu-item-4107"><a href="../quick-audit/">Doco</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4105" id="menu-item-4105"><a href="../quick-audit/">Quick Audit</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4094" id="menu-item-4094"><a href="../sitewide-audit/">Sitewide Audit</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4104" id="menu-item-4104"><a href="../deployment/">Deployment via Configuration Manager</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current_page_ancestor menu-item-has-children parent menu-item-4233" id="menu-item-4233"><a href="../application-control/">Essential</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children parent menu-item-4234" id="menu-item-4234"><a href="../application-control/">Application Control</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4242" id="menu-item-4242"><a href="../ism-0843/">ISM-0843</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4229" id="menu-item-4229"><a href="../ism-1870/">ISM-1870</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4241" id="menu-item-4241"><a href="../ism-1657/">ISM-1657</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children parent menu-item-4280" id="menu-item-4280"><a href="../user-application-hardening/">User Application Hardening</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4283" id="menu-item-4283"><a href="../ism-1654/">ISM-1654</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4305" id="menu-item-4305"><a href="../ism-1486/">ISM-1486</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-4425 current_page_item menu-item-4457" id="menu-item-4457"><a aria-current="page" href="../ism-1485/">ISM-1485</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4328" id="menu-item-4328"><a href="../ism-1585/">ISM-1585</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children parent menu-item-4332" id="menu-item-4332"><a href="../office-macros/">Restrict Office Macros</a>
+<ul class="sub-menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4339" id="menu-item-4339"><a href="../ism-1671/">ISM-1671</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4338" id="menu-item-4338"><a href="../ism-1488/">ISM-1488</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4347" id="menu-item-4347"><a href="../ism-1672/">ISM-1672</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4346" id="menu-item-4346"><a href="../ism-1489/">ISM-1489</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4408" id="menu-item-4408"><a href="../patch-operating-systems/">Patch Operating Systems</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5855" id="menu-item-5855"><a href="../downloads/">Downloads </a></li>
+<li class="sub-menu-left menu-item menu-item-type-post_type menu-item-object-page menu-item-3136" id="menu-item-3136"><a href="../contact/">Contact</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4202" id="menu-item-4202"><a href="../terms-of-service-agreement/">ABN 90 687 167 817</a></li>
+</ul>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/applay/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<style data-id="mpc-massive-styles">.mpc-textblock[id="mpc_textblock-316af0fda39acce"] {max-width:100%;}</style>
+<script id="mgurt-script-frontend-js" src="../wp-content/plugins/mgroadmaptimeline/assets/frontend.js"></script>
+<script id="owl-carousel-js" src="../wp-content/plugins/applay-showcase/js/owl-carousel/owl.carousel.min.js"></script>
+<script id="ias-devide-new-js" src="../wp-content/plugins/applay-showcase/devices/new/devices.js"></script>
+<script id="ias-js-js" src="../wp-content/plugins/applay-showcase/js/main.js"></script>
+<script id="coblocks-animation-js" src="../wp-content/plugins/coblocks/dist/js/coblocks-animation.js"></script>
+<script id="wp-hooks-js" src="../wp-includes/js/dist/hooks.min.js"></script>
+<script id="wp-i18n-js" src="../wp-includes/js/dist/i18n.min.js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="contact-form-7-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "contact-form-7", {"translation-revision-date":"2024-03-18 08:28:25+0000","generator":"GlotPress\/4.0.1","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"en_AU"},"Error:":["Error:"]}},"comment":{"reference":"includes\/js\/index.js"}} );
+//# sourceURL=contact-form-7-js-translations
+</script>
+<script id="bootstrap-js" src="../wp-content/themes/applay/js/bootstrap.min.js"></script>
+<script id="applay-js-js" src="../wp-content/themes/applay/js/applay.js"></script>
+<script id="wp-polyfill-js" src="../wp-includes/js/dist/vendor/wp-polyfill.min.js"></script>
+<script id="tp-tools-js-before">
+window.ESG ??={};ESG.E ??={};ESG.E.site_url='../';ESG.E.plugin_url='../wp-content/plugins/essential-grid/';ESG.E.ajax_url='#';ESG.E.nonce='bca1a672e6';ESG.E.tptools=true;ESG.E.waitTptFunc ??=[];ESG.F ??={};ESG.F.waitFor ??=(test,name) => new Promise((resolve) =>{const start=Date.now();let warned=false;const check=() =>{if (test()) return resolve();const waited=Date.now() - start;if (!warned && waited > 10000){warned=true;console.warn('Essential Grid is still waiting for ' + name);}setTimeout(check,waited < 2000 ? 29:400);};check();});ESG.F.waitTpt=() =>{ESG.F.waitFor(() => typeof jQuery !=='undefined' && window._tpt?.regResource && ESG.E?.plugin_url,'jQuery and tptools').then(() =>{if (!_tpt.gsap && !_tpt.R?.tpgsap?.url) _tpt.regResource({id:'tpgsap',url:ESG.E.plugin_url + 'public/assets/js/libs/tptools.js?ver=6.7.36'});_tpt.checkResources(['tpgsap']).then(() =>{if (window.tpGS && !_tpt?.Back){_tpt.eases=tpGS.eases;Object.keys(_tpt.eases).forEach((e) => {_tpt[e] ===undefined && (_tpt[e]=tpGS[e])});}jQuery(function(){ESG.E.waitTptFunc.forEach((f) =>{typeof f ==='function' && f();});ESG.E.waitTptFunc=[];});}).catch((e) =>{console.warn('Essential Grid could not load GSAP',e);});});};
+//# sourceURL=tp-tools-js-before
+</script>
+<script async="" data-wp-strategy="async" id="tp-tools-js" src="../wp-content/plugins/essential-grid/public/assets/js/libs/tptools.js"></script>
+<script id="mpc-massive-vendor-script-js-extra">
+var _mpc_ajax = "#";
+var _mpc_animations = "0";
+var _mpc_parallax = "0";
+var _mpc_scroll_to_id = "1";
+//# sourceURL=mpc-massive-vendor-script-js-extra
+</script>
+<script id="mpc-massive-vendor-script-js" src="../wp-content/plugins/mpc-massive/assets/js/mpc-vendor.min.js"></script>
+<script id="mpc-massive-script-js" src="../wp-content/plugins/mpc-massive/assets/js/mpc-scripts.min.js"></script>
+<script id="wpb_composer_front_js-js" src="../wp-content/plugins/js_composer/assets/js/dist/js_composer_front.min.js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"../wp-includes/js/wp-emoji-release.min.js"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=../wp-includes/js/wp-emoji-loader.min.js
+</script>
+<script data-cfasync="false">
+  document.onreadystatechange = function () {
+    if (document.readyState == "complete") {
+      var logout_link = document.querySelectorAll('a[href*="wp-login.php?action=logout"]');
+      if (logout_link) {
+        for(var i=0; i < logout_link.length; i++) {
+          logout_link[i].addEventListener( "click", function() {
+            Intercom('shutdown');
+          });
+        }
+      }
+    }
+  };
+</script>
+<script data-cfasync="false">
+  window.intercomSettings = {"app_id":"mag2tdt4","installation_type":"wordpress","installation_version":"3.0.2"};
+</script>
+<script data-cfasync="false">(function(){var w=window;var ic=w.Intercom;if(typeof ic==="function"){ic('reattach_activator');ic('update',w.intercomSettings);}else{var d=document;var i=function(){i.c(arguments);};i.q=[];i.c=function(args){i.q.push(args);};w.Intercom=i;var l=function(){var s=d.createElement('script');s.type='text/javascript';s.async=true;s.src='https://widget.intercom.io/widget/mag2tdt4';var x=d.getElementsByTagName('script')[0];x.parentNode.insertBefore(s, x);};if(document.readyState==='complete'){l();}else if(w.attachEvent){w.attachEvent('onload',l);}else{w.addEventListener('load',l,false);}}})()</script>
+</body>
+</html>
